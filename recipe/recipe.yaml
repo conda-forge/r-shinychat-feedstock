@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: r-shinychat
@@ -11,7 +11,7 @@ source:
   url:
     - ${{ cran_mirror }}/src/contrib/shinychat_${{ version }}.tar.gz
     - ${{ cran_mirror }}/src/contrib/Archive/shinychat/shinychat_${{ version }}.tar.gz
-  sha256: 25f1249fb18457fe4a51a55c9507cafba49abfb5536fdf213fd8ba7bc11a4e47
+  sha256: 0fe58f67a478ec47ed84cac032a83be2977a6f235677f9da8b77e7f3eefde1d3
 
 build:
   number: 0
